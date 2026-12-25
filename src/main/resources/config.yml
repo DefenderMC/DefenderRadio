@@ -1,0 +1,12 @@
+# Change these, then type /walkie reload. All go from 0.0 (off) to 1.0 (max).
+# Short cut-outs while someone talks
+stutter: 0.4
+# Quiet static under the voice
+crackle: 0.35
+# How thin and "small speaker" the voice sounds
+radio-sound: 0.7
+# Within this many blocks you already hear the normal voice, so the radio stays silent
+quiet-within-blocks: 24
+# Players whose name appears on the radio in the hand while they talk, for example [Steve, Alex].
+# Every name also needs its own items, models and textures in the texture pack, see DefenderPack.
+screen-names: []

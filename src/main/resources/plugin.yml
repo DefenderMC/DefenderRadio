@@ -1,0 +1,21 @@
+name: DefenderRadio
+version: '2.1.0'
+main: smp.defender.radio.DefenderRadio
+api-version: '1.21'
+description: Hold-to-talk walkie-talkies for Simple Voice Chat
+depend: [voicechat]
+softdepend: [packetevents]
+commands:
+  recipes:
+    description: See the recipes of all the custom items
+    usage: /recipes
+  walkie:
+    description: Give a walkie-talkie
+    usage: /walkie [player|reload]
+    permission: defender.radio
+permissions:
+  defender.radio:
+    default: op
+  defender.unlock:
+    description: Unlock channels that other players locked
+    default: op
